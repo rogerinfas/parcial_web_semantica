@@ -1,0 +1,39 @@
+=== RESUMEN DEL GRAFO RDF ===
+Triples en videojuegos.ttl        : 254
+Triples validados en .owl (XML)   : 254
+Triples totales (con alineación)  : 270
+Clases OWL (6)                 : Distribuidora, EstudioDesarrollador, Franquicia, Genero, Plataforma, Videojuego
+Object Properties (6)          : esDesarrolladoPor, esPublicadoPor, esSecuelaDe, estaDisponibleEn, formaParteDe, perteneceAGenero
+Datatype Properties (16)       : anioFundacion, anioLanzamiento, clasificacionESRB, creador, descripcion, fabricante ... (+10)
+Individuos nombrados (21)        : 21 recursos
+
+=== SPARQL 1: Videojuegos con Metacritic >= 90 (Estudio, Género, Año) ===
+  - The Legend of Zelda: Breath of the Wild (2017) | Metacritic: 97.0 | Estudio: Nintendo EPD | Género: Acción-Aventura
+  - Elden Ring (2022) | Metacritic: 96.0 | Estudio: FromSoftware | Género: RPG
+  - The Legend of Zelda: Tears of the Kingdom (2023) | Metacritic: 96.0 | Estudio: Nintendo EPD | Género: Acción-Aventura
+  - The Witcher 3: Wild Hunt (2015) | Metacritic: 93.0 | Estudio: CD Projekt Red | Género: RPG
+  - Hollow Knight (2017) | Metacritic: 90.0 | Estudio: Team Cherry | Género: Metroidvania
+  - Hollow Knight (2017) | Metacritic: 90.0 | Estudio: Team Cherry | Género: Acción-Aventura
+
+=== SPARQL 2: Secuelas y títulos de la misma franquicia ===
+  - 'The Legend of Zelda: Tears of the Kingdom' es secuela de 'The Legend of Zelda: Breath of the Wild' (Franquicia: The Legend of Zelda)
+
+=== SPARQL 3: Correspondencias de Schema Alignment ===
+  - Genero  --[owl:equivalentClass]-->  http://dbpedia.org/ontology/Genre
+  - Videojuego  --[owl:equivalentClass]-->  https://schema.org/VideoGame
+  - Videojuego  --[owl:equivalentClass]-->  http://dbpedia.org/ontology/VideoGame
+  - esPublicadoPor  --[owl:equivalentProperty]-->  https://schema.org/publisher
+  - estaDisponibleEn  --[owl:equivalentProperty]-->  https://schema.org/gamePlatform
+  - titulo  --[owl:equivalentProperty]-->  https://schema.org/name
+  - Distribuidora  --[rdfs:subClassOf]-->  https://schema.org/Organization
+  - EstudioDesarrollador  --[rdfs:subClassOf]-->  https://schema.org/Organization
+  - Franquicia  --[rdfs:subClassOf]-->  https://schema.org/CreativeWorkSeries
+
+=== SPARQL 4: Enlaces RDF de identidad (owl:sameAs -> Wikidata) ===
+  - Elden Ring  ==[owl:sameAs]==>  http://www.wikidata.org/entity/Q64826862
+  - FromSoftware  ==[owl:sameAs]==>  http://www.wikidata.org/entity/Q2414469
+  - Hollow Knight  ==[owl:sameAs]==>  http://www.wikidata.org/entity/Q29300592
+  - Nintendo  ==[owl:sameAs]==>  http://www.wikidata.org/entity/Q8093
+  - The Legend of Zelda: Breath of the Wild  ==[owl:sameAs]==>  http://www.wikidata.org/entity/Q17185964
+  - The Legend of Zelda: Tears of the Kingdom  ==[owl:sameAs]==>  http://www.wikidata.org/entity/Q64577191
+  - The Witcher 3: Wild Hunt  ==[owl:sameAs]==>  http://www.wikidata.org/entity/Q4267401
